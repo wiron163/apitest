@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","214","testCaseExec[caseInfo0]","","Tue Oct 14 17:32:40 CST 2025","passed","Tue Oct 14 17:32:40 CST 2025","","Test_framework","",""
+"","327","testCaseExec[caseInfo1]","","Tue Oct 14 17:32:40 CST 2025","broken","Tue Oct 14 17:32:40 CST 2025","","Test_framework","",""
+"","1","testCaseExec[caseInfo2]","","Tue Oct 14 17:32:41 CST 2025","broken","Tue Oct 14 17:32:41 CST 2025","","Test_framework","",""
